@@ -1,5 +1,5 @@
 # PTGaze
-We have uploaded the code related to Gaze360, and the model weights will be provided via a separate link later.
+We have uploaded the code related to Gaze360, and the model weights will be provided via a separate link later：https://drive.google.com/drive/folders/1QHy2xITAedyABMJoLkaa_dvalc0Vi6oI?usp=sharing
 
 @article{Wang2025Cross,
   title={Cross-DomainGazeEstimationviaProxy-basedContrastiveLearning},
